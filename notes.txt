@@ -1,0 +1,12 @@
+|
+
++----[SHA256]-----+
+root@localhost ~/m/myapp $ ls -la ~/.ssh
+total 15
+drwx------ 2 root root 3452 Dec 17 21:24 .
+drwx------ 8 root root 3452 Dec 17 20:18 ..
+-rw------- 1 root root  484 Dec 17 21:24 id_ed25519
+-rw-r--r-- 1 root root  112 Dec 17 21:24 id_ed25519.pub
+
+
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIH/5k6IYbMO34t7RNGhrI/eYWrk5sMd3JiBEAlFTiRyQ arsheencoder78618888@gmail.com
